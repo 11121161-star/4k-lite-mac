@@ -67,5 +67,15 @@ codesign --force --deep --sign - "$APP_BUNDLE"
 rm -rf "/Applications/$APP_NAME.app"
 cp -R "$APP_BUNDLE" "/Applications/$APP_NAME.app"
 
+# Package .dmg installer with /Applications drag-and-drop shortcut
+DMG_STAGE="$PROJ_DIR/build/dmg_stage"
+DMG_OUT="$PROJ_DIR/build/4K-Lite-v1.0.0-beta.1-macos-arm64.dmg"
+rm -rf "$DMG_STAGE" "$DMG_OUT"
+mkdir -p "$DMG_STAGE"
+cp -R "$APP_BUNDLE" "$DMG_STAGE/$APP_NAME.app"
+ln -s /Applications "$DMG_STAGE/Applications"
+hdiutil create -volname "$APP_NAME" -srcfolder "$DMG_STAGE" -ov -format UDZO "$DMG_OUT" >/dev/null
+rm -rf "$DMG_STAGE"
+
 echo "Installed: /Applications/$APP_NAME.app"
-du -sh "/Applications/$APP_NAME.app"
+du -sh "/Applications/$APP_NAME.app" "$DMG_OUT"

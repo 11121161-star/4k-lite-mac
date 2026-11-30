@@ -2,5 +2,7 @@
 .build/
 build/
 *.zip
+*.dmg
 4K Lite.app/
+4K-Lite-Icon-1024.png
 Resources/AppIcon.iconset/

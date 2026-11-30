@@ -37,9 +37,9 @@ brew install yt-dlp ffmpeg
 ```
 *(可選：如需啟用 16x 直連加速，可加裝 `brew install aria2`)*
 
-### 2. 解壓並安裝 `4K Lite.app`
-1. 喺右側 [**Releases**](../../releases) 下載 `4K-Lite-v1.0.0-beta.1-macos-arm64.zip`。
-2. 解壓後將 `4K Lite.app` 拖入 `/Applications`（應用程式資料夾）。
+### 2. 打開 `.dmg` 並安裝 `4K Lite.app`
+1. 喺右側 [**Releases**](../../releases) 下載 `4K-Lite-v1.0.0-beta.1-macos-arm64.dmg`。
+2. 雙擊打開 `.dmg` 後，將 `4K Lite.app` 拖入同一個視窗入面嘅 `Applications`（應用程式資料夾捷徑）。
 3. **解除 macOS Ad-hoc 簽名隔離提示**（首次開啟前喺 Terminal 行一次）：
    ```bash
    xattr -cr "/Applications/4K Lite.app"
