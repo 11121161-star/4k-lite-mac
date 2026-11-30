@@ -1,0 +1,6 @@
+.DS_Store
+.build/
+build/
+*.zip
+4K Lite.app/
+Resources/AppIcon.iconset/
