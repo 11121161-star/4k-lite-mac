@@ -1,4 +1,9 @@
-# 4K Lite (`v1.0.0-beta.1`) — 極輕量 macOS 原生影片下載器
+<p align="center">
+  <img src="Resources/AppIcon.png" width="128" height="128" alt="4K Lite App Icon">
+</p>
+
+<h1 align="center">4K Lite (<code>v1.0.0-beta.1</code>)</h1>
+<p align="center"><strong>極輕量 macOS 原生影片下載器 · 1.3 MB 純 SwiftUI 重構版</strong></p>
 
 將原本 **691 MB**（內置完整 Chromium / QtWebEngine、有廣告及每日下載上限）嘅 `4K Video Downloader+`，重構為只有 **1.3 MB**（核心執行檔僅 `311 KB`，輕咗 **530 倍**）嘅純原生 Apple Silicon SwiftUI 應用程式。
 
@@ -38,7 +43,7 @@ brew install yt-dlp ffmpeg
 *(可選：如需啟用 16x 直連加速，可加裝 `brew install aria2`)*
 
 ### 2. 打開 `.dmg` 並安裝 `4K Lite.app`
-1. 喺右側 [**Releases**](../../releases) 下載 `4K-Lite-v1.0.0-beta.1-macos-arm64.dmg`。
+1. 喺右側 [**Releases**](../../releases) 下載 **`4K-Lite-v1.0.0-beta.1-macos-arm64.dmg`**。
 2. 雙擊打開 `.dmg` 後，將 `4K Lite.app` 拖入同一個視窗入面嘅 `Applications`（應用程式資料夾捷徑）。
 3. **解除 macOS Ad-hoc 簽名隔離提示**（首次開啟前喺 Terminal 行一次）：
    ```bash
@@ -53,7 +58,7 @@ brew install yt-dlp ffmpeg
 ```bash
 ./build.sh
 ```
-腳本會自動生成 Retina `AppIcon.icns`、以 `swiftc -O` 編譯 `arm64-apple-macos13.0` 原生執行檔、完成 Ad-hoc 簽名並安裝至 `/Applications/4K Lite.app`。
+腳本會自動生成 Retina `AppIcon.icns` 及 `Resources/AppIcon.png`、以 `swiftc -O` 編譯 `arm64-apple-macos13.0` 原生執行檔、完成 Ad-hoc 簽名、打包 `.dmg` 並安裝至 `/Applications/4K Lite.app`。
 
 ---
 
